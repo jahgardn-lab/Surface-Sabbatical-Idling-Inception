@@ -1,0 +1,36 @@
+{
+    "activeFile": "",
+    "expandedProjectPaths": [
+    ],
+    "fileStates": {
+        "": {
+            "scaleInDock": 0.75
+        },
+        "platformer-level-1-IdlingInception.tmx#tilemap_packed": {
+            "scaleInEditor": 1
+        },
+        "tilemap_packed.tsx": {
+            "scaleInDock": 2,
+            "scaleInEditor": 1
+        }
+    },
+    "last.exportedFilePath": "C:/Users/jadeg/OneDrive/Desktop/CMPM 120/Surface-Sabbatical-Idling-Inception/assets",
+    "last.imagePath": "C:/Users/jadeg/OneDrive/Desktop/CMPM 120/Surface-Sabbatical-Idling-Inception/assets",
+    "map.height": 45,
+    "map.lastUsedExportFilter": "JSON map files (*.tmj *.json)",
+    "map.lastUsedFormat": "tmx",
+    "map.width": 20,
+    "openFiles": [
+    ],
+    "project": "platformer-level-1-IdlingInception.tiled-project",
+    "property.type": "bool",
+    "recentFiles": [
+        "tilemap_packed.tsx"
+    ],
+    "tileset.embedInMap": true,
+    "tileset.lastUsedFormat": "tsx",
+    "tileset.tileSize": {
+        "height": 64,
+        "width": 64
+    }
+}
